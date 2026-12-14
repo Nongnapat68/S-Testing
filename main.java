@@ -1,6 +1,6 @@
 public class main {
 
-    public int formulaTwo(int systolic, int diastolic) {
+    public int calculateBloodPressure(int systolic, int diastolic) {
         for (int i = 0; i < diastolic; i++) {
             if (systolic > diastolic) {
                 systolic = systolic + 1;
