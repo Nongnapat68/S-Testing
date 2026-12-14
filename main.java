@@ -1,14 +1,14 @@
 public class main {
 
-    public int formulaTwo(int x, int y) { // x = 2 y = 3
-        for (int i = 0; i < y; i++) {
-            if (x > y) {
-                x = x + 1;
+    public int formulaTwo(int systolic, int diastolic) {
+        for (int i = 0; i < diastolic; i++) {
+            if (systolic > diastolic) {
+                systolic = systolic + 1;
             } else {
-                x = x + 2;
+                systolic = systolic - 1;
             }
         }
-            return x;
+            return systolic     ;
 
     }
 
